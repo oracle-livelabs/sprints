@@ -5,3 +5,28 @@
 *.patch
 env.sh
 .vscode/
+# macOS metadata
+.AppleDouble
+.LSOverride
+._*
+
+# Local secrets and environment settings
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Editor files and temporary files
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and generated development artifacts
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.terraform/
